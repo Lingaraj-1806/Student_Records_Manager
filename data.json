@@ -1,0 +1,70 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Asha",
+      "age": 20,
+      "courses": [
+        "Python"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Oviya",
+      "age": 22,
+      "courses": [
+        "Django"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "linga",
+      "age": 20,
+      "courses": [
+        "Java"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "nadheem",
+      "age": 20,
+      "courses": [
+        "Java"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Python",
+      "students": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Python",
+      "students": []
+    },
+    {
+      "id": 3,
+      "name": "Django",
+      "students": [
+        3
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Java",
+      "students": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": 5,
+      "name": "data structure",
+      "students": []
+    }
+  ]
+}
